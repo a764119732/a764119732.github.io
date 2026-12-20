@@ -1,0 +1,5 @@
+#!name=ARM1 蜂窝稳定性对照（长期版）
+#!desc=独立定时测试；保留已有节点、DNS、分流。最多24次，间隔12小时后重新启用可开始新一轮。
+
+[Script]
+ARM1 4G Probe v2 = type=cron,script-path=https://raw.githubusercontent.com/a764119732/a764119732.github.io/main/mobile-probe/arm1-4g-probe-v2.js,cronexpr="*/5 * * * *",timeout=90,enable=true
